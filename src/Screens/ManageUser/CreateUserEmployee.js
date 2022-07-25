@@ -121,6 +121,7 @@ const CreateUserEmployee = props => {
                                     fontSize: 18,
                                     fontFamily: 'DMSans-Regular',
                                     color: '#fff',
+                                    
                                     fontWeight: 'bold',
                                 }}>
                                 Manage Users  {">"} Create User (Employee)
